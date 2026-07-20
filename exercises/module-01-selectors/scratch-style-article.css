@@ -9,3 +9,27 @@
    4. All span elements with class="highlight" — bold, yellow background
    5. First letter of every paragraph — 2x font size, red
    ============================================ */
+
+h1 {
+  color: #52307c;
+  text-align: center;
+}
+
+#author {
+  color: gray;
+  font-style: italic;
+}
+
+.content {
+  line-height: 1.8;
+}
+
+.highlight {
+  font-weight: bold;
+  background-color: #ffdb58;
+}
+
+p::first-letter {
+  font-size: 200%;
+  color: #dc143c;
+}
