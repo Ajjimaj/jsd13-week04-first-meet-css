@@ -3,7 +3,6 @@
    Fix the color values. Do NOT modify the HTML file.
    ============================================ */
 
-
 /* --- Bug 1 ---
    Goal: Background should be teal (#008080).
    Current: Not working — the hex value is missing something.
@@ -11,11 +10,10 @@
 */
 
 .hex-box {
-  background: 008080;
+  background: #008080;
   color: white;
   padding: 20px;
 }
-
 
 /* --- Bug 2 ---
    Goal: Text color should be black at 50% opacity (rgba).
@@ -24,10 +22,9 @@
 */
 
 .semi-box {
-  color: rgba(0, 0, 0, 2);
+  color: rgba(0, 0, 0, 0.5);
   font-size: 1.2rem;
 }
-
 
 /* --- Bug 3 ---
    Goal: Text should be dark enough to read against the light background.
@@ -37,6 +34,6 @@
 
 .bad-contrast {
   background: #f0f0f0;
-  color: #b0c4de;
+  color: #5a7ead;
   padding: 20px;
 }
