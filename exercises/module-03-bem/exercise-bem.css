@@ -4,7 +4,6 @@
    Do NOT modify the HTML file.
    ============================================ */
 
-
 /* --- Bug 1 ---
    Goal: .card--dark .card__title should be white.
    Current: Both titles have the same color.
@@ -17,10 +16,9 @@
   color: red;
 }
 
-.card--dark.card__title {
+.card--dark .card__title {
   color: white;
 }
-
 
 /* --- Bug 2 ---
    Goal: The heading and button should be styled with BEM names.
@@ -29,19 +27,18 @@
    Fix: rename these generic selectors to match the BEM classes.
 */
 
-.title {
+.card__title {
   font-size: 1.5rem;
   font-weight: bold;
 }
 
-.title.btn {
+.card__title.btn {
   font-size: 1rem;
   padding: 8px 16px;
   background: blue;
   color: white;
   border: none;
 }
-
 
 /* --- Bug 3 ---
    Goal: .card--active should add a blue border.
@@ -52,4 +49,8 @@
 .card {
   border: 2px solid #ccc;
   padding: 16px;
+}
+
+.card--active {
+  border-color: blue;
 }
