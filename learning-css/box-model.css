@@ -17,7 +17,7 @@ div {
   /* lock size of content */
   box-sizing: border-box;
   /* short-hand border */
-  border: 5px rosybrown solid;
+  border: 5px solid rosybrown;
   border-radius: 20px;
   margin: 0 auto;
 }

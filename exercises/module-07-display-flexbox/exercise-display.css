@@ -3,7 +3,6 @@
    Fix the layout issues. Do NOT modify the HTML file.
    ============================================ */
 
-
 /* --- Bug 1 ---
    Goal: Items centered both horizontally and vertically.
    Current: They're in a flex container but not centered.
@@ -14,8 +13,9 @@
   display: flex;
   height: 200px;
   border: 1px dashed #999;
+  justify-content: center;
+  align-items: center;
 }
-
 
 /* --- Bug 2 ---
    Goal: Items should be in a horizontal row.
@@ -27,8 +27,8 @@
 .flex-row {
   border: 1px dashed #999;
   padding: 8px;
+  align-items: baseline;
 }
-
 
 /* --- Bug 3 ---
    Goal: The link should be block-level so the whole padded area is clickable.
