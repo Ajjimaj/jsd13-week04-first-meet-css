@@ -1,0 +1,36 @@
+/* ชี้ไปทั้งหมดคือทุก element */
+* {
+  padding: 0px;
+  margin: 0px;
+  box-sizing: border-box;
+}
+
+/* box hello world */
+div {
+  /* short-hand padding
+  add 4 values: top right bottom left
+  add 3 values: right left bottom
+  add 2 values: (top/bot) (right/left)
+  add 1 values: all
+*/
+  padding: 32px 64px 18px;
+  /* lock size of content */
+  box-sizing: border-box;
+  /* short-hand border */
+  border: 5px rosybrown solid;
+  border-radius: 20px;
+  margin: 0 auto;
+}
+/* padding-top: 18px;
+  padding-right: 20px;
+  padding-left: 100px; 
+*/
+
+/* border: dashed 10px;
+  border-color: tan;
+  border-radius: 20px; */
+
+/* specific <div />  == add class
+.hello = element
+สาเหตุจาก extension ที่ใช้อาจจะมี div อยู่ด้วย
+*/
