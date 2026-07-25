@@ -3,17 +3,15 @@
    Fix the CSS. Do NOT modify the HTML file.
    ============================================ */
 
-
 /* --- Bug 1 ---
    Goal: Only top-level li items should be bold.
    Current: ALL li items including nested ones are bold.
    Fix the descendant selector to use a child selector instead.
 */
 
-.nav li {
+.nav > li ul {
   font-weight: bold;
 }
-
 
 /* --- Bug 2 ---
    Goal: The first paragraph AFTER each h3 should be italic.
@@ -21,10 +19,9 @@
    Fix the selector.
 */
 
-h3 p {
+h3 + p {
   font-style: italic;
 }
-
 
 /* --- Bug 3 ---
    Goal: Hovering the button should turn its background red.
@@ -32,7 +29,7 @@ h3 p {
    Fix the selector.
 */
 
-.btn-hover hover {
+.btn-hover:hover {
   background: red;
   color: white;
 }
