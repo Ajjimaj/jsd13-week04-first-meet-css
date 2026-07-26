@@ -3,7 +3,6 @@
    Fix the responsive issues. Do NOT modify the HTML file.
    ============================================ */
 
-
 /* --- Bug 1 ---
    Goal: 0-640px = red, 640-768px = orange, 768px+ = green
    Current: The order is wrong — the 640px rule overrides the 768px one.
@@ -14,18 +13,17 @@
   color: red;
 }
 
-@media (min-width: 768px) {
+@media (min-width: 769px) {
   .responsive-text {
     color: green;
   }
 }
 
-@media (min-width: 640px) {
+@media (min-width: 640px) and (max-width: 768px) {
   .responsive-text {
     color: orange;
   }
 }
-
 
 /* --- Bug 2 ---
    Goal: Screens 480px+ should have font-size 1.25rem.
@@ -33,10 +31,11 @@
    Add one media query for min-width: 480px.
 */
 
-.mobile-text {
-  font-size: 1rem;
+@media (min-width: 480px) {
+  .mobile-text {
+    font-size: 1.25rem;
+  }
 }
-
 
 /* --- Bug 3 ---
    Goal: Below 600px, columns stack vertically.
@@ -44,14 +43,19 @@
    Add a media query that changes the flex direction at max-width: 600px.
 */
 
-.row {
-  display: flex;
-  gap: 16px;
+@media (max-width: 600px) {
+  .row {
+    display: flex;
+    gap: 16px;
+    flex-direction: column;
+  }
 }
 
-.col {
-  flex: 1;
-  background: #dfe6e9;
-  padding: 24px;
-  text-align: center;
+@media (max-width: 600px) {
+  .col {
+    flex: 1;
+    background: #dfe6e9;
+    padding: 24px;
+    text-align: center;
+  }
 }
