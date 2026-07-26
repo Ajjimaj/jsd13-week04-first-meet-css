@@ -24,3 +24,57 @@
    12. body — max-width 1000px, margin auto
    13. .post — font-size 1.125rem
    ============================================ */
+
+/* ========= mobile first ========= */
+/* task 1: box sizing and reset */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+/* task 2: body */
+body {
+  font-family: sans-serif;
+  line-height: 1.6;
+  padding: 16px;
+}
+
+/* task 3: header */
+.site-header {
+  text-align: center;
+  margin-bottom: 24px;
+}
+
+/* task 4: nav */
+.nav {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  align-items: center;
+}
+
+/* task 5: nav a */
+.nav a {
+  text-decoration: none;
+  color: #0984e3;
+}
+
+.nav a:hover {
+  color: black;
+}
+
+/* task 6: area */
+.content-area {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+/* task 7: widget */
+.sidebar-widget {
+  background-color: #f4f4f4;
+  padding: 16px;
+  text-align: center;
+  /* margin: 1px; */
+}
