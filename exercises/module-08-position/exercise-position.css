@@ -3,7 +3,6 @@
    Fix the positioning issues. Do NOT modify the HTML file.
    ============================================ */
 
-
 /* --- Bug 1 ---
    Goal: Header stays at top, content starts below it.
    Current: Header is fixed but content flows behind it.
@@ -30,6 +29,9 @@
   padding: 24px;
 }
 
+.exercise:first-of-type {
+  margin-top: 80px;
+}
 
 /* --- Bug 2 ---
    Goal: "NEW" badge is in the top-right corner of the card.
@@ -42,6 +44,7 @@
   padding: 24px;
   border-radius: 8px;
   margin-top: 24px;
+  position: relative; /* abs position */
 }
 
 .badge {
@@ -50,8 +53,10 @@
   padding: 4px 12px;
   font-size: 0.8rem;
   font-weight: bold;
+  position: absolute; /* abs position */
+  top: 0;
+  right: 0;
 }
-
 
 /* --- Bug 3 ---
    Goal: Sidebar sticks when scrolling, content scrolls beside it.
@@ -70,6 +75,7 @@
   padding: 16px;
   top: 80px;
   align-self: flex-start;
+  position: fixed;
 }
 
 .scroll-content {
