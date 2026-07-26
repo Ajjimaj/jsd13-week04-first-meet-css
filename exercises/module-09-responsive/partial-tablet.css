@@ -4,23 +4,26 @@
    Below 768px, columns stack vertically.
    ============================================ */
 
-.responsive-layout {
-  display: flex;
-  gap: 24px;
-}
+/* Refactoring */
 
-.main-col {
-  flex: 2;
-  background: #dfe6e9;
-  padding: 24px;
-}
+@media (min-width: 768px) {
+  .responsive-layout {
+    display: flex;
+    gap: 24px;
+  }
 
-.side-col {
-  flex: 1;
-  background: #b2bec3;
-  padding: 24px;
-}
+  .main-col {
+    flex: 2;
+    background: #dfe6e9;
+    padding: 24px;
+  }
 
+  .side-col {
+    flex: 1;
+    background: #b2bec3;
+    padding: 24px;
+  }
+}
 
 /* --- Task ---
    Add a media query for max-width: 767px that makes the layout stack.
