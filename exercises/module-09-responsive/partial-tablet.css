@@ -29,3 +29,22 @@
    Add a media query for max-width: 767px that makes the layout stack.
    Change .responsive-layout to flex-direction: column.
 */
+@media (max-width: 767px) {
+  .responsive-layout {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+  }
+
+  .main-col {
+    flex: 2;
+    background: #dfe6e9;
+    padding: 24px;
+  }
+
+  .side-col {
+    flex: 1;
+    background: #b2bec3;
+    padding: 24px;
+  }
+}
