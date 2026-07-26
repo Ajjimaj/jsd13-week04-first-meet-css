@@ -53,3 +53,42 @@ body {
   display: flex;
   margin-top: 60px;
 }
+
+/* task 5: sidebar */
+.sidebar {
+  width: 220px;
+  background-color: white;
+  padding: 20px;
+  position: sticky;
+  top: 80px;
+  align-self: flex-start;
+  height: auto;
+}
+
+/* task 6: main-content */
+.main-content {
+  flex: 1;
+  padding: 24px;
+  max-width: 800px;
+}
+
+/* task 7: product-card */
+.product-card {
+  position: relative;
+  border: 1px solid #ddd;
+  padding: 16px;
+  display: inline-block;
+  margin-top: 16px;
+}
+
+/* task 8: product-card_badge */
+.product-card__badge {
+  position: absolute;
+  top: 8px;
+  right: 8px;
+  background-color: #d63031;
+  color: white;
+  padding: 4px 8px;
+  font-size: 0.75rem;
+  font-weight: bold;
+}
