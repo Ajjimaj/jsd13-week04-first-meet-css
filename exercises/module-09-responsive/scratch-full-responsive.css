@@ -99,3 +99,20 @@ body {
     flex: 1;
   }
 }
+/* 
+DESKTOP (min-width: 1024px):
+   12. body — max-width 1000px, margin auto
+   13. .post — font-size 1.125rem */
+
+/* ========= desktop ========= */
+@media (min-width: 1024px) {
+  body {
+    max-width: 1000px;
+    margin: auto;
+    background-color: #d5cdc2;
+  }
+
+  .post {
+    font-size: 1.125rem;
+  }
+}
