@@ -160,6 +160,29 @@ body {
 /* 7. .footer — text-align center, padding 32px, background #2d3436, color white, margin-top 40px
       .footer__text — font-size 0.9rem, color #b2bec3*/
 
+.footer {
+  text-align: center;
+  padding: 32px;
+  background-color: #2d3436;
+  color: white;
+  margin-top: 40px;
+}
+
+.footer__text {
+  font-style: 0.9rem;
+  color: #b2bec3;
+}
+
 /* 8. RESPONSIVE:
       At max-width: 600px, make .menu__grid flex-direction column
       At max-width: 600px, reduce .header padding */
+
+@media (max-width: 600px) {
+  .menu__grid {
+    flex-direction: column;
+  }
+
+  .header {
+    padding: 30px 10px 20px;
+  }
+}
