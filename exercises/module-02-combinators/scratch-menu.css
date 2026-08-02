@@ -12,3 +12,76 @@
    7. The li that contains .dropdown — position relative
    8. Hover over that li — .dropdown becomes visible (display: block)
    ============================================ */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* task 1 */
+.navbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background-color: darkolivegreen;
+  padding: 15px;
+}
+
+/* task 2 */
+.logo {
+  color: white;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+/* task 3 */
+.nav-links {
+  display: flex;
+  list-style: none;
+  gap: 20px;
+}
+
+/* task 4 */
+.nav-links a {
+  color: white;
+  text-decoration: none;
+  padding: 16px;
+}
+
+/* task 5 */
+.nav-links a:hover {
+  color: burlywood;
+}
+
+/* task 6 */
+.dropdown {
+  display: none;
+  position: absolute;
+  /* line-height: 10px; */
+
+  /* ให้ dropdown ลงมาพอดีกับแถบ nav-bar */
+  top: 100%;
+
+  list-style: none;
+  padding: 0;
+  margin: 0;
+
+  background-color: rgb(58, 42, 26);
+  border-radius: 5px;
+}
+
+.dropdown a {
+  display: block;
+  white-space: nowrap;
+}
+
+/* task 7 */
+.nav-links li {
+  position: relative;
+}
+
+/* task 8 */
+.nav-links li:hover .dropdown {
+  display: block;
+}
